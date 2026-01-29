@@ -1,0 +1,191 @@
+2026-01-29 07:33:26 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 07:34:43 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 07:35:58 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 07:36:09 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 07:45:57 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:26:21 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:27:19 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:30:44 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:37:54 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:38:19 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:40:50 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:41:29 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:41:40 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:42:21 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:42:25 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:42:57 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:43:02 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:45:23 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:45:36 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:47:16 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:49:03 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:49:10 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:49:20 [ERROR]: Database connection error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2026-01-29 08:53:33 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:53:33 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:53:33 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:53:33 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:53:33 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:53:33 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:54:12 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:58:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 08:59:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:00:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:02:46 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:03:06 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:12:54 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:14:48 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:15:50 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:16:13 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:21:54 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:24:42 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:25:41 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:27:08 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:35:48 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:48:52 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:48:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:48:52 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:48:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:48:52 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:48:53 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:51:50 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:53:07 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 09:53:56 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 09:57:34 [ERROR]: Database connection error: 
+2026-01-29 10:00:30 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:00:30 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:00:30 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:00:30 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:00:30 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:00:30 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:02:19 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:03:26 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:03:26 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:03:26 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:03:26 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:03:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:03:27 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:28 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:28 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:28 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:28 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:29 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:29 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:37 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:04:44 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching categories: relation "categories" does not exist
+2026-01-29 10:05:17 [ERROR]: Error fetching books: relation "books" does not exist
+2026-01-29 10:19:44 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 10:20:11 [ERROR]: 500 - relation "users" does not exist - POST /api/v1/auth/register
+2026-01-29 10:23:04 [ERROR]: 500 - null value in column "role_id" of relation "users" violates not-null constraint - POST /api/v1/auth/register
+2026-01-29 10:25:37 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:37 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:37 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:37 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:41 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:42 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:43 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:44 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:25:45 [ERROR]: Error fetching books: relation "ratings" does not exist
+2026-01-29 10:26:52 [ERROR]: Error fetching books: syntax error at or near "FROM"
+2026-01-29 10:26:52 [ERROR]: Error fetching books: syntax error at or near "FROM"
+2026-01-29 10:26:52 [ERROR]: Error fetching books: syntax error at or near "FROM"
+2026-01-29 10:26:52 [ERROR]: Error fetching books: syntax error at or near "FROM"
+2026-01-29 10:29:25 [ERROR]: 500 - null value in column "role_id" of relation "users" violates not-null constraint - POST /api/v1/auth/register
+2026-01-29 10:29:36 [ERROR]: 500 - null value in column "role_id" of relation "users" violates not-null constraint - POST /api/v1/auth/register
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:31:08 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:33:18 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:06 [ERROR]: Error checking favorite: relation "favorites" does not exist
+2026-01-29 10:34:28 [ERROR]: Error adding favorite: relation "favorites" does not exist
+2026-01-29 10:34:31 [ERROR]: Error adding favorite: relation "favorites" does not exist
+2026-01-29 10:42:21 [ERROR]: Error removing favorite: relation "favorites" does not exist
+2026-01-29 10:42:25 [ERROR]: Error removing favorite: relation "favorites" does not exist
+2026-01-29 10:42:27 [ERROR]: Error removing favorite: relation "favorites" does not exist
+2026-01-29 10:48:04 [ERROR]: Error removing favorite: relation "favorites" does not exist

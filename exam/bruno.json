@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "exam",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
