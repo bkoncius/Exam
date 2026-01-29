@@ -39,7 +39,7 @@ export default function BookCard({ book, onBookClick }) {
   };
 
   return (
-    <div className="bg-white hover:shadow" onClick={() => onBookClick(book.id)}>
+    <div className="bg-white hover:shadow" >
       <div
         className="w-full bg-gray-200 rounded-md mb-3 flex items-center justify-center overflow-hidden"
         style={{ aspectRatio: "3/4" }}
